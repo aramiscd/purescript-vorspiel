@@ -1,4 +1,9 @@
-{
-  "package": { "name": "vorspiel", "dependencies": [ maybe, "prelude" ] },
-  "workspace": { "packageSet": { "registry": "88.0.1" }, "extraPackages": {} }
-}
+package:
+  name: vorspiel
+  dependencies:
+    - maybe
+    - prelude
+workspace:
+  packageSet:
+    registry: 88.0.1
+  extraPackages: {}

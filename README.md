@@ -1,6 +1,6 @@
 # purescript-vorspiel
 
-The PureScript prelude with `<|` and `|>`.
+The PureScript prelude with pipe operators.
 
 
 ## Installation

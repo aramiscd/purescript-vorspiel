@@ -1,4 +1,4 @@
-module Vorspiel
+module Aramis.Vorspiel
     ( module Prelude
     , module Maybe
     , (++)

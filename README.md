@@ -8,3 +8,10 @@ The PureScript prelude with pipe operators.
 ```
 spago install vorspiel
 ```
+
+
+## Usage
+
+```
+import Aramis.Vorspiel
+```
